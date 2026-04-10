@@ -1,0 +1,9 @@
+Django==5.2.8
+gunicorn
+whitenoise
+torch
+torchvision
+ultralytics
+Pillow
+requests
+python-dotenv
